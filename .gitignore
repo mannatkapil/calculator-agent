@@ -1,0 +1,59 @@
+# ========================
+# Python
+# ========================
+__pycache__/
+*.pyo
+*.pyd
+*.pyc
+*.egg
+*.egg-info/
+dist/
+build/
+*.so
+
+# ========================
+# Virtual Environment (uv)
+# ========================
+.venv/
+venv/
+env/
+
+# uv lock file — commit this if you want reproducible installs,
+# otherwise ignore it. For personal/learning projects, ignoring is fine.
+# uv.lock  ← uncomment this line to ignore it
+
+# ========================
+# Environment Variables
+# ========================
+.env
+.env.*
+!.env.example
+
+# ========================
+# Python Version File
+# ========================
+# .python-version is usually safe to commit with uv,
+# but ignore it if you don't want to pin the version in git.
+# .python-version
+
+# ========================
+# OS & Editor Junk
+# ========================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# JetBrains / PyCharm
+.idea/
+
+# ========================
+# Logs & Misc
+# ========================
+*.log
+*.tmp
+*.bak
+.cache/

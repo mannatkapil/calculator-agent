@@ -1,0 +1,11 @@
+
+langchain
+langgraph
+langchain-groq
+langchain-google-genai
+# fastapi
+# uvicorn
+
+pydantic 
+pydantic-settings
+streamlit
